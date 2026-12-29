@@ -1,0 +1,7 @@
+# Genesis Doors — physical observations only
+
+These are selected redacted original camera excerpts from 27 December and a new, explicitly labelled aggregate report of separate retained physical diagnostic receipts. No VM screenshot is included. The CPU photo shows a fixed one-shot Qwen token, not a complete interactive OS. The PCI photo shows hardware detection, not computation. The R255 aggregate was independently recomputed from two retained sets of ten values: 20/20 matched after hexadecimal normalization, zero reported errors, physical admission false. R261 records metadata only. Raw hardware values, identifiers and private code are excluded.
+
+The `verify_public_evidence.py` file is newly written, ordinary read-only verification code. It checks packaged file hashes and consistency of the disclosed summary. It does not execute inference, access hardware, establish provenance of the original camera footage, or replace independent physical reproduction. The summary's equality flags are redacted aggregate results, not raw readings that an outsider can independently compare. Hashes establish file integrity, not truth of the claims.
+
+Run `python verify_public_evidence.py` from the extracted directory. PASS means only these published files match the manifest and the disclosed arithmetic/status summary is internally consistent. It is not evidence that the latest standalone desktop or native Radeon computation works. GPU safety requirements remain unresolved (see the report). All code that directly accesses hardware remains outside the public bundle.

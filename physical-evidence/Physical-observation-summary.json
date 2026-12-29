@@ -1,0 +1,65 @@
+{
+  "provenance": "Redacted summary made from retained owner-recorded evidence; raw identifiers and hardware-register values omitted. Not independent physical reproduction.",
+  "camera_excerpts": {
+    "date": "2026-12-27",
+    "physical_cpu": {
+      "prompt": "THE CAPITAL OF FRANCE IS",
+      "token_id": 12095,
+      "displayed_answer": "PARIS",
+      "reported_seconds": 7,
+      "model_pre_post_hash": "PASS",
+      "scope": "one-shot CPU-only, firmware-provided display"
+    },
+    "read_only_graphics_detection": {
+      "pci_functions_displayed": 29,
+      "displayed_device": "AMD Radeon",
+      "scope": "metadata observation only"
+    },
+    "physical_gpu_computation": false
+  },
+  "separate_2026_12_28_diagnostic": {
+    "checkpoint": "R255",
+    "archived_photo_receipt_comparisons": 20,
+    "matching_comparisons": 20,
+    "per_comparison_equal": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "reported_errors": 0,
+    "stable": true,
+    "physical_admission": false,
+    "result": "read-only status observed; remains HOLD"
+  },
+  "separate_owner_metadata_diagnostic": {
+    "checkpoint": "R261",
+    "reviewed_metadata_groups": 12,
+    "state": "metadata only; attribution and recovery unproven",
+    "gpu_execution": false,
+    "retirement": false
+  },
+  "not_proven": [
+    "integrated standalone interactive boot",
+    "physical Radeon calculations by the Doors driver",
+    "physical device memory isolation",
+    "reliable physical GPU recovery",
+    "firmware-controlled thermal protection"
+  ]
+}
